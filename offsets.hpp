@@ -2,9 +2,9 @@
 #include <cstdint>
 
 namespace offsets {
-    inline constexpr uintptr_t FakeDataModelPointer = 0x9C92450;
+    inline constexpr uintptr_t FakeDataModelPointer = 0x9c22af8;
     inline constexpr uintptr_t FakeDataModelToDataModel = 0x1F8;
-    inline constexpr uintptr_t VisualEnginePointer = 0x8E878F8;
+    inline constexpr uintptr_t VisualEnginePointer = 0x8e878f8;
 
     inline constexpr uintptr_t LocalPlayer = 0x118;
     inline constexpr uintptr_t ModelInstance = 0x2D0;
