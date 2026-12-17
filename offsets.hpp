@@ -29,4 +29,31 @@ namespace offsets {
     inline constexpr uintptr_t JumpPower = 0x19C;
 
     inline constexpr uintptr_t viewmatrix = 0x1B0;
+
+    inline constexpr uintptr_t ChamsVisualEngineRenderView = 0xC50;
+    inline constexpr uintptr_t ChamsVisualEngineDimensions = 0xB10;
+
+    inline constexpr uintptr_t ChamsRenderViewDeviceD3D11 = 0x10;
+    inline constexpr uintptr_t ChamsD3DDevicePtr = 0x198;
+    inline constexpr uintptr_t ChamsD3DContextPtr = 0x1A0;
+    inline constexpr uintptr_t ChamsD3DContextObj = 0x1F0;
+    inline constexpr uintptr_t ChamsD3DSwapChainPtr = 0x80;
+
+    inline constexpr uintptr_t ChamsD3DDeviceVTable = 0x75B2950;
+    inline constexpr uintptr_t ChamsGeometryD3D11VTable = 0x75B3130;
+    inline constexpr uintptr_t ChamsFastClusterVTable = 0x7617648;
+    inline constexpr uintptr_t ChamsFastClusterVTableSub = 0x7617508;
+    inline constexpr uintptr_t ChamsFastClusterBindingVTable = 0x76184D0;
+    inline constexpr uintptr_t ChamsFastClusterEntityVTable = 0x76185B0;
+
+    inline constexpr uintptr_t ChamsFastClusterBindingSubobject = 0x90;
+    inline constexpr uintptr_t ChamsFastClusterEntityBegin = 0x48;
+    inline constexpr uintptr_t ChamsFastClusterEntityEnd = 0x50;
+    inline constexpr uintptr_t ChamsFastClusterBindingOwner = 0x60;
+    inline constexpr uintptr_t ChamsFastClusterEntityMaterial = 0x20;
+    inline constexpr uintptr_t ChamsFastClusterEntityDecal = 0x48;
+
+    inline constexpr uintptr_t ChamsBasePartClusterNode = 0x180;
+
+    inline constexpr uintptr_t ChamsDebugDisableFastClusterOcclusionCulling = 0x86f1a08;
 }
